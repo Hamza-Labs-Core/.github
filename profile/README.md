@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./hamza-labs-crest.png" alt="Hamza Labs" width="220" />
+</p>
+
 # Hamza Labs
 
 **Privacy-first tools and developer utilities.**
