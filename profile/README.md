@@ -27,7 +27,7 @@
 
 - **[Bareed](https://github.com/Hamza-Labs-Core/Bareed)** (بريد): native desktop mail with multi-account sync and local rules, built with Rust and Slint.
 - **[Maktaba](https://github.com/Hamza-Labs-Core/Maktaba)** (مكتبة): self-hosted media server for large video libraries, with Arabic-first transcription and search.
-- **[Jo3ba](https://github.com/Hamza-Labs-Core/Make-It-Offline)** (جعبة): download videos with yt-dlp and keep an offline library. Follows channels and playlists, and imports Tartube databases.
+- **[Jo3ba](https://github.com/Hamza-Labs-Core/Jo3ba)** (جعبة): download videos with yt-dlp and keep an offline library. Follows channels and playlists, and imports Tartube databases.
 - **Maktab office tools**: pure-Rust, Arabic-native viewers and engines, first used by Bareed for attachments.
   [Nosos](https://github.com/Hamza-Labs-Core/Nosos) (documents) · [Jadawel](https://github.com/Hamza-Labs-Core/Jadawel) (spreadsheets) · [Shara2e7](https://github.com/Hamza-Labs-Core/Shara2e7) (slides) · [Rosoom](https://github.com/Hamza-Labs-Core/Rosoom) (drawings)
 - **[Zajel](https://github.com/Hamza-Labs-Core/zajel)** (زاجل): private peer-to-peer encrypted messaging. Local discovery, WebRTC across networks, and a signaling server that never sees message content.
