@@ -2,57 +2,59 @@
   <img src="./hamza-labs-crest.png" alt="Hamza Labs" width="220" />
 </p>
 
-# Hamza Labs
+<h1 align="center">Hamza Labs · مختبرات حمزة</h1>
 
-**Privacy-first tools and developer utilities.**
-
-We build open-source software focused on secure communication, developer productivity, and system diagnostics.
-
-🌐 [hamzalabs.dev](https://hamzalabs.dev)
-
----
-
-## Open Source Projects
-
-### [Zajel](https://github.com/Hamza-Labs-Core/zajel)
-**Private peer-to-peer encrypted messaging** — named after the Arabic word for "carrier pigeon."
-
-Zajel enables secure communication between devices without trusting a central server. Messages are end-to-end encrypted with X25519 key exchange and ChaCha20-Poly1305, and the signaling server never sees message content.
-
-- Local network auto-discovery via mDNS — no internet required
-- Cross-network connections via WebRTC with QR code pairing
-- File transfer support
-- Cross-platform: Android, iOS, Windows, Linux, macOS
-- Built with Flutter, Cloudflare Workers, and TypeScript
-
-### [LogViewer](https://github.com/Hamza-Labs-Core/LogViewer)
-**macOS log viewer and system restart analyzer** built with SwiftUI.
-
-A native tool for browsing system logs, streaming live output, and diagnosing kernel panics on macOS.
-
-- Browse app logs, system logs, and live log streams
-- Analyze kernel panics and correlate crashes
-- Filter by level, time range, process, or full-text search
-- Export in plain text, JSON, or CSV
-- Requires macOS 14.0+
-
-### [Global-Context](https://github.com/Hamza-Labs-Core/Global-Context)
-**Event-sourced context store for Claude Code sessions.**
-
-Captures every hook event as immutable JSON and provides projection-based queries for context recovery across sessions.
-
-- Append-only event store with CQRS architecture
-- Per-project isolation and per-session event streams
-- Five projection types for flexible context retrieval
-- Progressive summarization for large sessions
-- Zero external dependencies
+<p align="center">
+  <b>Software built with integrity, excellence and ownership, in Arabic and English.</b><br />
+  <a href="https://hamzalabs.dev">hamzalabs.dev</a> · <a href="https://hamzalabs.dev/products">Products</a> · <a href="https://hamzalabs.dev/contact">Contact</a>
+</p>
 
 ---
 
-## Tech Stack
+## Products
 
-`Flutter` `Swift` `TypeScript` `Dart` `Python` `Cloudflare Workers` `Node.js`
+| Product | What it is | Status |
+| --- | --- | --- |
+| [**Al Ummah Now**](https://www.alummahnow.net) | An Islamic video and community platform in Arabic and English. Upload videos, go live, post to your channel and see what the community is sharing. | Live |
+| [**Maktaba**](https://maktaba.tv) · [repo](https://github.com/Hamza-Labs-Core/Maktaba) | A free, open-source, self-hosted video library. It keeps your films, series and recordings at home, transcribes every video so you can search what was said, and plays them on every screen. | Available |
+| [**Tamma**](https://tamma.dev) | AI coding agents that take work from a GitHub issue or a plain-language request through planning, tests, code, review and delivery, with human approvals at every step. | Early preview |
+| [**Keyatlas**](https://keyatlas.hamzalabs.dev) | A native macOS and Windows companion app for QMK, Vial and VIA keyboards and macropads, with a live visual atlas of every key, knob and layer. | Beta |
+| [**Bareed**](https://bareed.hamzalabs.dev) · [repo](https://github.com/Hamza-Labs-Core/Bareed) | A native desktop mail app for Windows, macOS and Linux. Mail, calendar, people and tasks live in an encrypted profile on your own computer, with rules that run offline. | In development |
 
-## Get Involved
+## Open source
 
-All our public repositories welcome contributions. Check the individual repos for setup instructions and contribution guidelines.
+### Apps
+
+- **[Bareed](https://github.com/Hamza-Labs-Core/Bareed)** (بريد): native desktop mail with multi-account sync and local rules, built with Rust and Slint.
+- **[Maktaba](https://github.com/Hamza-Labs-Core/Maktaba)** (مكتبة): self-hosted media server for large video libraries, with Arabic-first transcription and search.
+- **[Jo3ba](https://github.com/Hamza-Labs-Core/Make-It-Offline)** (جعبة): download videos with yt-dlp and keep an offline library. Follows channels and playlists, and imports Tartube databases.
+- **Maktab office tools**: pure-Rust, Arabic-native viewers and engines, first used by Bareed for attachments.
+  [Nosos](https://github.com/Hamza-Labs-Core/Nosos) (documents) · [Jadawel](https://github.com/Hamza-Labs-Core/Jadawel) (spreadsheets) · [Shara2e7](https://github.com/Hamza-Labs-Core/Shara2e7) (slides) · [Rosoom](https://github.com/Hamza-Labs-Core/Rosoom) (drawings)
+- **[Zajel](https://github.com/Hamza-Labs-Core/zajel)** (زاجل): private peer-to-peer encrypted messaging. Local discovery, WebRTC across networks, and a signaling server that never sees message content.
+- **[Roznama](https://github.com/Hamza-Labs-Core/Roznama)** (روزنامة): a privacy-respecting calendar that brings every account into one planning view, with a world map and travel-time-aware scheduling.
+- **[Daleel](https://github.com/Hamza-Labs-Core/Daleel)** (دليل): Arabic-first market and social-media research. Ask a question in Arabic or English and get a decision-ready report.
+
+### Tools for AI coding agents
+
+- **[Lawh](https://github.com/Hamza-Labs-Core/lawh)** (لوح): a self-hosted reading room where agents publish HTML pages and people read, comment and record decisions.
+- **[agent-trail](https://github.com/Hamza-Labs-Core/agent-trail)**: a repository's record of what agent sessions learned, so the next session starts from it.
+- **[Saqr](https://github.com/Hamza-Labs-Core/saqr)** (صقر): orchestrate, observe and control coding agents from terminal, desktop or phone, with end-to-end encrypted sync.
+- **[Global-Context](https://github.com/Hamza-Labs-Core/Global-Context)**: an event-sourced context store for Claude Code sessions.
+- **[T3 Code usage dashboard](https://github.com/Hamza-Labs-Core/t3code-usage-dashboard)**: local, read-only usage, cost and plan limits for T3 Code, Z.ai and Kimi Code.
+- **[Reverse Acapella](https://github.com/Hamza-Labs-Core/reverse-acapella)**: turn any audio or video file into timestamped individual sounds as text, subtitles and Premiere Pro markers.
+
+### Diagnostics and infrastructure
+
+- **[CrashScope](https://github.com/Hamza-Labs-Core/Windows-Events-Analyzer)**: finds crashes on a Windows machine from four sources and ranks them by severity.
+- **[LogViewer](https://github.com/Hamza-Labs-Core/LogViewer)**: a native macOS log viewer and kernel-panic analyzer built with SwiftUI.
+- **[Hamza Labs Auth](https://github.com/Hamza-Labs-Core/hamza-labs-auth)**: one sign-in for Hamza Labs services at [auth.hamzalabs.dev](https://auth.hamzalabs.dev).
+
+---
+
+## Built with
+
+`Rust` `Slint` `Go` `TypeScript` `C#` `Swift` `Flutter` `Python` `Cloudflare Workers`
+
+## Get involved
+
+Our public repositories welcome issues and contributions. Each repo has its own setup instructions. For anything else, write to us through [hamzalabs.dev/contact](https://hamzalabs.dev/contact).
