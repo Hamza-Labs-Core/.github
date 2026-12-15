@@ -13,13 +13,13 @@
 
 ## Products
 
-|  | Product | What it is | Status |
-| --- | --- | --- | --- |
-| <img src="./logos/al-ummah-now.png" alt="" width="48" height="48" /> | [**Al Ummah Now**](https://www.alummahnow.net) | An Islamic video and community platform in Arabic and English. Upload videos, go live, post to your channel and see what the community is sharing. | Live |
-| <img src="./logos/maktaba.svg" alt="" width="48" height="48" /> | [**Maktaba**](https://maktaba.tv) · [repo](https://github.com/Hamza-Labs-Core/Maktaba) | A free, open-source, self-hosted video library. It keeps your films, series and recordings at home, transcribes every video so you can search what was said, and plays them on every screen. | Available |
-| <img src="./logos/tamma.png" alt="" width="48" height="48" /> | [**Tamma**](https://tamma.dev) | AI coding agents that take work from a GitHub issue or a plain-language request through planning, tests, code, review and delivery, with human approvals at every step. | Early preview |
-| <img src="./logos/keyatlas.svg" alt="" width="48" height="48" /> | [**Keyatlas**](https://keyatlas.hamzalabs.dev) | A native macOS and Windows companion app for QMK, Vial and VIA keyboards and macropads, with a live visual atlas of every key, knob and layer. | Beta |
-| <img src="./logos/bareed.svg" alt="" width="48" height="48" /> | [**Bareed**](https://bareed.hamzalabs.dev) · [repo](https://github.com/Hamza-Labs-Core/Bareed) | A native desktop mail app for Windows, macOS and Linux. Mail, calendar, people and tasks live in an encrypted profile on your own computer, with rules that run offline. | In development |
+| Product | What it is | Status |
+| :---: | --- | --- |
+| <img src="./logos/al-ummah-now.png" alt="" width="64" height="64" /><br />[**Al Ummah Now**](https://www.alummahnow.net) | An Islamic video and community platform in Arabic and English. Upload videos, go live, post to your channel and see what the community is sharing. | Live |
+| <img src="./logos/maktaba.svg" alt="" width="64" height="64" /><br />[**Maktaba**](https://maktaba.tv) · [repo](https://github.com/Hamza-Labs-Core/Maktaba) | A free, open-source, self-hosted video library. It keeps your films, series and recordings at home, transcribes every video so you can search what was said, and plays them on every screen. | Available |
+| <img src="./logos/tamma.png" alt="" width="64" height="64" /><br />[**Tamma**](https://tamma.dev) | AI coding agents that take work from a GitHub issue or a plain-language request through planning, tests, code, review and delivery, with human approvals at every step. | Early preview |
+| <img src="./logos/keyatlas.svg" alt="" width="64" height="64" /><br />[**Keyatlas**](https://keyatlas.hamzalabs.dev) | A native macOS and Windows companion app for QMK, Vial and VIA keyboards and macropads, with a live visual atlas of every key, knob and layer. | Beta |
+| <img src="./logos/bareed.svg" alt="" width="64" height="64" /><br />[**Bareed**](https://bareed.hamzalabs.dev) · [repo](https://github.com/Hamza-Labs-Core/Bareed) | A native desktop mail app for Windows, macOS and Linux. Mail, calendar, people and tasks live in an encrypted profile on your own computer, with rules that run offline. | In development |
 
 ## Open source
 
